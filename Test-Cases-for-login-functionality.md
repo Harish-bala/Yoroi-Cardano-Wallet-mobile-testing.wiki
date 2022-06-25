@@ -19,7 +19,7 @@ App should be installed without any errors on the mobile device.
 1. If face biometrics does not maches by any chance "Face Not Matching" error should display on screen.
 
 ## No Biometric on Device
-if there is no biometric on a device or it is switched off, then the PIN log-in method should be enabled.
+If there is no biometric on a device or it is switched off, then the PIN log-in method should be enabled.
 
 ## Change Login Method Test case
 The log-in method can be changed in the application settings.
