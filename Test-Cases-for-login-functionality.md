@@ -24,15 +24,18 @@ if there is no biometric on a device or it is switched off, then the PIN log-in 
 ## Change Login Method Test case
 The log-in method can be changed in the application settings.
 After sucessfull login user should be able to change default login method to PIN login method.
+
 ### Disable signin with your biometrics
 1. on clicking settings "WALLET" and "APPLICATION" options should display on top of the screen.
 1. Select "APPLICATION" tab, Applicaion page should load without any error
 1. Under "Security", "Cange PIN" and "Signin with your biometrics" should be displayed
 1. By default "Signin with your biometrics" should be enabled.
+
+### SET PIN
 1. To change login method disable "Signin with your biometrics" 
-1. To disable Biometric Autharization should popup
+1. To disable, Biometrics Authorization should popup
 1. After sucessful Authorization, Set PIN screen should display
 1. ON Set PIN screen "Enter the PIN" should display
-1. User should able to Set new login PIN and 
+1. Should able to Set new login PIN and 
 1. login Method should be changed to PIN Method from Device biometrics
 
